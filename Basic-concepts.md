@@ -8,5 +8,5 @@ No resets - every player's action takes place in the same evolving galaxy. Every
 ### [Tick based](https://github.com/Gaddnzwerch/solid/issues/9)
 Times not waiting for no-one. Every hour one in-game year passes.
 
-### Speed of ligth is a limit
+### [Speed of ligth is a limit](https://github.com/Gaddnzwerch/solid/issues/16)
 The speed of ligth limits the communication. You'll know in four ticks what's happening now in your colony four lightyears away.
