@@ -5,7 +5,7 @@ Solid is a 4X strategy game.
 ###  Persistent setting
 No resets - every player's action takes place in the same evolving galaxy. Every action leaves it's traces. Rising, staggering and failing empires are there to stay.
 
-### Tick based #9
+### Tick based solid#9
 Times not waiting for no-one. Every hour one in-game year passes.
 
 ### Speed of ligth is a limit
