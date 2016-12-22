@@ -1,5 +1,5 @@
 # Main ideas
-Solid is a 4X strategy game. 
+Solid is a client-server-based 4X strategy game. It focusses on the long-term development of your civilization.
 
 ## Features
 ###  Persistent setting
