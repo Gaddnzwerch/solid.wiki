@@ -2,7 +2,7 @@
 Solid is a client-server-based 4X strategy game. It focusses on the long-term development of your civilization.
 
 ## Features
-###  Persistent setting
+###  [Persistent setting](https://github.com/Gaddnzwerch/solid/issues/12)
 No resets - every player's action takes place in the same evolving galaxy. Every action leaves it's traces. Rising, staggering and failing empires are there to stay.
 
 ### [Tick based](https://github.com/Gaddnzwerch/solid/issues/9)
